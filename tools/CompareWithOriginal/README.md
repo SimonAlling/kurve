@@ -196,7 +196,6 @@ The spawn square counts as solid unless the first tick restores a full 3×3 back
 Elm has no `Math.fround`. Options include a round trip through `elm/bytes` (`Bytes.Encode.float32`) or a pure-Elm implementation.
 Things to keep in mind:
 
-  * The rounding must happen on the stored values: the position after moving, and the direction after turning.
   * The original rounds once from extended precision; `fround(x + sin(dir))` in JavaScript rounds twice (to double, then to float). That only matters if the double result lies exactly halfway between two floats, which should be extraordinarily rare.
   * The original's `sin`/`cos` (Borland's RTL on the x87) and JavaScript's may differ in the last bit. The DOSBox validation found no difference between the harness (glibc's `sinl`) and the real game in ~16,000 states, but JavaScript's `Math.sin` is double precision only.
 
