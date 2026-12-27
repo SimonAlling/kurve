@@ -75,11 +75,11 @@ messages numberOfSpawnTicks =
         , repeat numberOfSpawnTicks SpawnTick
 
         -- A short while passes by:
-        , repeat 20 (AnimationFrame frameDeltaInMs)
+        , repeat 19 (AnimationFrame frameDeltaInMs)
 
         -- Green turns until it crashes into itself:
         , press (Key "ArrowLeft")
-        , repeat 167 (AnimationFrame frameDeltaInMs)
+        , repeat 168 (AnimationFrame frameDeltaInMs)
 
         -- Round over; button is released:
         , release (Key "ArrowLeft")
@@ -89,8 +89,8 @@ messages numberOfSpawnTicks =
 
         -- User waits for the replay to finish:
         , repeat numberOfSpawnTicks SpawnTick
-        , repeat 20 (AnimationFrame frameDeltaInMs)
-        , repeat 167 (AnimationFrame frameDeltaInMs)
+        , repeat 19 (AnimationFrame frameDeltaInMs)
+        , repeat 168 (AnimationFrame frameDeltaInMs)
 
         -- User quits to lobby:
         , pressAndRelease (Key "Escape")

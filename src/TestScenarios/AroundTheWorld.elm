@@ -28,7 +28,7 @@ green =
         }
         |> andProgramIt
             -- Intended to make the Kurve touch each of the four walls on its way around the world.
-            [ ( 526, TurningRight )
+            [ ( 525, TurningRight )
             , ( 45, NotTurning )
             , ( 420, TurningRight )
             , ( 45, NotTurning )

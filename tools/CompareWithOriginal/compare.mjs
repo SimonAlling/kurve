@@ -134,17 +134,13 @@ function cloneScenarioFrom(round, { holes }, dumpTicks = []) {
     };
 }
 
-/**
- * The original samples the buttons _after_ moving, so the buttons in tick N affect the direction in tick N + 1 (see README.md#input-delay).
- * The clone applies the turning state of tick N before moving in tick N.
- */
 function turningFor(id, ticks) {
     const result = [];
     let previous = "none";
     for (const record of ticks) {
         const input = record.inputs.find((i) => i.id === id);
         const turning = input.left && !input.right ? "left" : input.right && !input.left ? "right" : "none";
-        if (turning !== previous) result.push([record.tick + 1, turning]);
+        if (turning !== previous) result.push([record.tick, turning]);
         previous = turning;
     }
     return result;
@@ -206,10 +202,12 @@ function compareRound(round, clone, scenario) {
         const originalRecord = ticks[t - 1];
         const previousOriginalRecord = t === 1 ? start : ticks[t - 2];
         const cloneRecord = clone.ticks[t - 1];
+        const previousCloneRecord = t === 1 ? start.players : clone.ticks[t - 2]; // The clone gets the original's spawn state.
         for (const id of ids) {
             const o = originalRecord.players.find((p) => p.id === id);
             const oBefore = previousOriginalRecord.players.find((p) => p.id === id);
             const c = cloneRecord.find((k) => k.id === id);
+            const cBefore = previousCloneRecord.find((k) => k.id === id);
             if (oBefore.dead) continue; // Already dead in the original; nothing more to compare.
 
             // When a Kurve dies and only one remains, the original ends the round immediately, so the remaining Kurves don't move in that tick.
@@ -239,9 +237,9 @@ function compareRound(round, clone, scenario) {
                     id,
                     player: PLAYER_NAMES[id],
                     kind,
-                    // The original's dir has already been updated for the next tick at this point.
+                    // The dir has already been updated for the next tick at this point.
                     original: { x: o.x, y: o.y, dir: oBefore.dir, pixel: [oPx, oPy], dead: o.dead },
-                    clone: { x: c.x, y: c.y, dir: c.dir, pixel: [cPx, cPy], dead: c.dead },
+                    clone: { x: c.x, y: c.y, dir: cBefore.dir, pixel: [cPx, cPy], dead: c.dead },
                     driftSoFar: maxDrift[id],
                 });
                 firstDivergenceTick ??= t;
