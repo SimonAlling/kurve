@@ -106,7 +106,9 @@ Rounds diverge mostly because of **float32 vs double**.
 
 The original stores `x`, `y` and `dir` as `float` (computing in x87 extended precision, then rounding on every store), while the clone uses `Float` (double).
 The difference accumulates until a Kurve ends up in a different pixel than in the original.
-With 6 players, the first divergence happens at tick 259 in the median case (10th percentile: 67, 90th: 550), whereas rounds last ~1300 ticks.
+With 6 players, the first divergence happens at tick 283 in the median case (10th percentile: 75, 90th: 585), whereas rounds last ~1300 ticks.
+(The tool prints the median and percentiles in its summary.)
+
 It's usually a 1-pixel difference that only rarely changes the outcome of the round; but when it does, it's essentially random.
 
 ```bash
