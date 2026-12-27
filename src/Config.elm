@@ -73,7 +73,7 @@ type alias KurveConfig =
 
 
 type alias SpawnConfig =
-    { margin : Float
+    { margin : Int
     , desiredMinimumDistanceTurningRadiusFactor : Float
     , protectionAudacity : Float
     , flickerFrequency : Float
