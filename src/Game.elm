@@ -22,6 +22,7 @@ module Game exposing
 import Color exposing (Color)
 import Config exposing (Config, WorldConfig)
 import Dialog
+import Dict exposing (Dict)
 import Drawing exposing (WhatToDraw, getColorAndDrawingPosition)
 import Events exposing (Prevention(..))
 import Holes exposing (HoleStatus, Holiness(..), getHoliness, updateHoleStatus)
@@ -29,7 +30,7 @@ import Input exposing (Button)
 import Overlay
 import Players exposing (ParticipatingPlayers)
 import Random
-import Round exposing (FinishedRound(..), Kurves, Round, RoundInitialState, modifyAlive, modifyDead, roundIsOver)
+import Round exposing (FinishedRound(..), Kurves, Round, RoundInitialState, roundIsOver)
 import Set exposing (Set)
 import Spawn exposing (SpawnState, generateKurves)
 import Thickness exposing (theThickness)
@@ -37,6 +38,8 @@ import Turning exposing (computeAngleChange, computeTurningState, turningStateFr
 import Types.Angle as Angle exposing (Angle)
 import Types.FrameTime exposing (LeftoverFrameTime)
 import Types.Kurve as Kurve exposing (Fate(..), Kurve, UserInteraction(..), modifyReversedInteractions)
+import Types.PlayerId exposing (PlayerId)
+import Types.Score exposing (Score)
 import Types.Speed as Speed
 import Types.Tick as Tick exposing (Tick)
 import Types.Tickrate as Tickrate
@@ -165,7 +168,11 @@ prepareRoundFromKnownInitialState worldConfig initialState =
 
         round : Round
         round =
-            { kurves = { alive = theKurves, dead = [] }
+            { kurves =
+                { alive = theKurves
+                , dead = []
+                }
+            , roundScores = Round.initScores theKurves
             , occupiedPixels = initialOccupiedPixels worldConfig theKurves
             , initialState = initialState
             }
@@ -188,35 +195,40 @@ initialOccupiedPixels worldConfig =
 reactToTick : Config -> Tick -> Round -> ( TickResult Round, WhatToDraw )
 reactToTick config tick currentRound =
     let
-        ( newKurves, newOccupiedPixels, newColoredDrawingPositions ) =
-            List.foldr
+        checkResult : ResultOfCheckingOneKurve
+        -- Type name is slightly awkward; here it's the result of checking _all_ of them.
+        checkResult =
+            List.foldl
                 (checkIndividualKurve config tick)
-                ( { alive = [] -- We start with the empty list because the new one we'll create may not include all the Kurves from the old one.
-                  , dead = currentRound.kurves.dead -- Dead Kurves, however, will not spring to life again.
-                  }
-                , currentRound.occupiedPixels
-                , []
-                )
+                { kurves =
+                    { alive = [] -- We start with the empty list because the new one we'll create may not include all the Kurves from the old one.
+                    , dead = currentRound.kurves.dead -- Dead Kurves, however, will not spring to life again.
+                    }
+                , roundScores = currentRound.roundScores
+                , occupiedPixels = currentRound.occupiedPixels
+                , coloredDrawingPositions = []
+                }
                 currentRound.kurves.alive
 
         newCurrentRound : Round
         newCurrentRound =
-            { kurves = newKurves
-            , occupiedPixels = newOccupiedPixels
+            { kurves = checkResult.kurves
+            , roundScores = checkResult.roundScores
+            , occupiedPixels = checkResult.occupiedPixels
             , initialState = currentRound.initialState
             }
 
         tickResult : TickResult Round
         tickResult =
-            if roundIsOver newKurves then
+            if roundIsOver checkResult.kurves then
                 RoundEnds tick (Finished newCurrentRound)
 
             else
                 RoundKeepsGoing newCurrentRound
     in
     ( tickResult
-    , { headDrawing = newKurves.alive |> List.map getColorAndDrawingPosition
-      , bodyDrawing = newColoredDrawingPositions
+    , { headDrawing = checkResult.kurves.alive |> List.map getColorAndDrawingPosition
+      , bodyDrawing = checkResult.coloredDrawingPositions
       }
     )
 
@@ -243,17 +255,21 @@ tickResultToGameState liveOrReplay pausedOrNot tickResult =
             RoundOver liveOrReplayWithFinishedRound pausedOrNot tickThatEndedIt Dialog.NotOpen
 
 
+type alias ResultOfCheckingOneKurve =
+    { kurves : Kurves
+    , roundScores : Dict PlayerId Score
+    , occupiedPixels : OccupiedPixels
+    , coloredDrawingPositions : List ( Color, DrawingPosition )
+    }
+
+
 checkIndividualKurve :
     Config
     -> Tick
     -> Kurve
-    -> ( Kurves, OccupiedPixels, List ( Color, DrawingPosition ) )
-    ->
-        ( Kurves
-        , OccupiedPixels
-        , List ( Color, DrawingPosition )
-        )
-checkIndividualKurve config tick kurve ( checkedKurves, occupiedPixels, coloredDrawingPositions ) =
+    -> ResultOfCheckingOneKurve
+    -> ResultOfCheckingOneKurve
+checkIndividualKurve config tick kurve { kurves, roundScores, occupiedPixels, coloredDrawingPositions } =
     let
         turningState : TurningState
         turningState =
@@ -271,21 +287,34 @@ checkIndividualKurve config tick kurve ( checkedKurves, occupiedPixels, coloredD
 
         coloredDrawingPositionsAfterCheckingThisKurve : List ( Color, DrawingPosition )
         coloredDrawingPositionsAfterCheckingThisKurve =
-            List.map (Tuple.pair kurve.color) newKurveDrawingPositions ++ coloredDrawingPositions
+            coloredDrawingPositions ++ List.map (Tuple.pair kurve.color) newKurveDrawingPositions
 
-        kurvesAfterCheckingThisKurve : Kurves -> Kurves
-        kurvesAfterCheckingThisKurve =
+        ( kurvesAfterCheckingThisKurve, roundScoresAfterCheckingThisKurve ) =
             case fate of
                 Dies ->
-                    modifyDead ((::) checkedKurve)
+                    let
+                        deadAfterCheckingThisKurve : List Kurve
+                        deadAfterCheckingThisKurve =
+                            checkedKurve :: kurves.dead
+                    in
+                    ( { kurves
+                        | dead = deadAfterCheckingThisKurve
+                      }
+                    , Round.updateScores deadAfterCheckingThisKurve roundScores
+                    )
 
                 Lives ->
-                    modifyAlive ((::) checkedKurve)
+                    ( { kurves
+                        | alive = kurves.alive ++ [ checkedKurve ]
+                      }
+                    , roundScores
+                    )
     in
-    ( kurvesAfterCheckingThisKurve checkedKurves
-    , occupiedPixelsAfterCheckingThisKurve
-    , coloredDrawingPositionsAfterCheckingThisKurve
-    )
+    { kurves = kurvesAfterCheckingThisKurve
+    , roundScores = roundScoresAfterCheckingThisKurve
+    , occupiedPixels = occupiedPixelsAfterCheckingThisKurve
+    , coloredDrawingPositions = coloredDrawingPositionsAfterCheckingThisKurve
+    }
 
 
 type alias HolinessTransition =

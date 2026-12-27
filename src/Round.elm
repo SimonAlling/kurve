@@ -3,25 +3,25 @@ module Round exposing
     , Kurves
     , Round
     , RoundInitialState
+    , initScores
     , initialStateForReplaying
-    , modifyAlive
-    , modifyDead
-    , modifyKurves
+    , mapAliveKurves
     , roundIsOver
-    , scores
     , unpackFinished
+    , updateScores
     )
 
 import Dict exposing (Dict)
 import Random
 import Types.Kurve as Kurve exposing (Kurve)
 import Types.PlayerId exposing (PlayerId)
-import Types.Score exposing (Score(..))
+import Types.Score as Score exposing (Score(..))
 import World exposing (OccupiedPixels)
 
 
 type alias Round =
     { kurves : Kurves
+    , roundScores : Dict PlayerId Score
     , occupiedPixels : OccupiedPixels
     , initialState : RoundInitialState
     }
@@ -48,19 +48,9 @@ type alias RoundInitialState =
     }
 
 
-modifyKurves : (Kurves -> Kurves) -> Round -> Round
-modifyKurves f round =
-    { round | kurves = f round.kurves }
-
-
-modifyAlive : (List Kurve -> List Kurve) -> Kurves -> Kurves
-modifyAlive f kurves =
-    { kurves | alive = f kurves.alive }
-
-
-modifyDead : (List Kurve -> List Kurve) -> Kurves -> Kurves
-modifyDead f kurves =
-    { kurves | dead = f kurves.dead }
+mapAliveKurves : (Kurve -> Kurve) -> Round -> Round
+mapAliveKurves f ({ kurves } as round) =
+    { round | kurves = { kurves | alive = List.map f kurves.alive } }
 
 
 roundIsOver : Kurves -> Bool
@@ -91,20 +81,29 @@ initialStateForReplaying (Finished round) =
     { initialState | spawnedKurves = theKurves |> List.map Kurve.reset |> sortKurves }
 
 
-scores : Round -> Dict PlayerId Score
-scores { kurves } =
-    let
-        scoresOfDead : List ( Score, Kurve )
-        scoresOfDead =
-            List.indexedMap (Score >> Tuple.pair) (List.reverse kurves.dead)
-
-        scoresOfAlive : List ( Score, Kurve )
-        scoresOfAlive =
-            List.map (Tuple.pair (Score <| List.length kurves.dead)) kurves.alive
-    in
-    scoresOfDead ++ scoresOfAlive |> List.foldl (\( score, kurve ) -> Dict.insert kurve.id score) Dict.empty
-
-
 sortKurves : List Kurve -> List Kurve
 sortKurves =
     List.sortBy .id
+
+
+initScores : List Kurve -> Dict PlayerId Score
+initScores spawnedKurves =
+    List.foldl (\kurve scores -> Dict.insert kurve.id (Score 0) scores) Dict.empty spawnedKurves
+
+
+updateScores : List Kurve -> Dict PlayerId Score -> Dict PlayerId Score
+updateScores deadIncludingWhoJustDied roundScores =
+    let
+        deadIds : List PlayerId
+        deadIds =
+            List.map .id deadIncludingWhoJustDied
+
+        awardPointIfStillAlive : PlayerId -> Score -> Score
+        awardPointIfStillAlive id score =
+            if List.member id deadIds then
+                score
+
+            else
+                Score.increment score
+    in
+    roundScores |> Dict.map awardPointIfStillAlive
