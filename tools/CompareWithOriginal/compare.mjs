@@ -443,6 +443,15 @@ function printSummary(results) {
     for (const [key, count] of Object.entries(counts).sort((a, b) => b[1] - a[1])) {
         console.log(`  ${String(count).padStart(5)}  ${key}`);
     }
+
+    const ticks = results
+        .map((r) => r.firstDivergenceTick)
+        .filter((tick) => tick !== null)
+        .sort((a, b) => a - b);
+    if (ticks.length > 0) {
+        const percentile = (p) => ticks[Math.floor(((ticks.length - 1) * p) / 100)];
+        console.log(`\nTick of first divergence (in the ${ticks.length} rounds that diverged): median ${percentile(50)}, 10th percentile ${percentile(10)}, 90th percentile ${percentile(90)}`);
+    }
 }
 
 // ---- Utilities ----
