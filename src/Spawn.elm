@@ -18,7 +18,7 @@ import Types.Player exposing (Player)
 import Types.PlayerId exposing (PlayerId)
 import Types.Radius as Radius
 import Util exposing (isEven)
-import World exposing (Pixel, Position, distanceBetween)
+import World exposing (Position, distanceBetween)
 
 
 type alias SpawnState =
@@ -187,7 +187,7 @@ generateKurveState config numberOfPlayers existingPositions holeStatusFromPrevio
         Random.independentSeed
 
 
-spawnArea : SpawnConfig -> WorldConfig -> ( Pixel, Pixel )
+spawnArea : SpawnConfig -> WorldConfig -> ( ( Int, Int ), ( Int, Int ) )
 spawnArea { margin } { width, height } =
     let
         topLeft : ( Int, Int )
