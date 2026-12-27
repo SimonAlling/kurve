@@ -52,12 +52,12 @@ makeLap i =
 
 expectedOutcome : RoundOutcome
 expectedOutcome =
-    { tickThatShouldEndIt = tickNumber 23876
+    { tickThatShouldEndIt = tickNumber 23877
     , howItShouldEnd =
         { aliveAtTheEnd = []
         , deadAtTheEnd =
             [ { id = playerIds.green
-              , theDrawingPositionItNeverMadeItTo = { x = 363, y = 190 }
+              , theDrawingPositionItNeverMadeItTo = { x = 364, y = 190 }
               }
             ]
         }

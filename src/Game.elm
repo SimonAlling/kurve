@@ -449,8 +449,8 @@ updateKurve config turningState occupiedPixels kurve =
             --   * The coordinate system is "flipped" (wrt standard math) such that the Y axis points downwards.
             --   * Directions are zeroed around down, not right as in standard math.
             --
-            ( x + distanceTraveledSinceLastTick * Angle.sin newDirection
-            , y + distanceTraveledSinceLastTick * Angle.cos newDirection
+            ( x + distanceTraveledSinceLastTick * Angle.sin kurve.state.direction
+            , y + distanceTraveledSinceLastTick * Angle.cos kurve.state.direction
             )
 
         ( confirmedDrawingPositions, fate ) =

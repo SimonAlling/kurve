@@ -56,7 +56,6 @@ The game thinks it's talking to BGI and DOS, but it's talking to the stand-ins i
 A `Platform.worker` that plays out the round using the clone's `Game.reactToTick`, given what the original decided:
 
   * **Spawn state:** the clone gets the original's spawn positions and directions (as floats; the original's directions are float32 values).
-  * **Inputs:** the original reads the buttons _after_ moving, so buttons held in tick _N_ affect the direction in tick _N_ + 1. The clone applies the turning state of tick _N_ _before_ moving in tick _N_. So the original's buttons in tick _N_ become the clone's turning state in tick _N_ + 1.
   * **Holes:** before each tick, each Kurve's `HoleStatus` is overwritten so that it is holy exactly when the original's is (see [the hole mapping](#hole-mapping)).
 
 ### Comparing: `compare.mjs`
@@ -166,12 +165,6 @@ npm run compare-with-original -- --players red,yellow --seeds 9 --rounds 3 --flo
 
 This is counted as `equivalent` (it's a cosmetic difference, practically speaking), so `--verbose` doesn't show it; use `--dump 3:0` with the harness to see it.
 
-<a id="input-delay"></a>
-### The clone reacts one tick earlier
-
-Because the original reads the buttons after moving, a button pressed between two ticks affects movement one tick later than in the clone (see [the clone](#clone-simulation)).
-The comparison compensates for this, so it never shows up as a divergence. It's a difference in how the game _feels_, not in the simulation.
-
 <a id="solid-segment-length"></a>
 ### Solid segments are 1 tick too short (sometimes) in the clone
 
@@ -203,7 +196,7 @@ The spawn square counts as solid unless the first tick restores a full 3×3 back
 Elm has no `Math.fround`. Options include a round trip through `elm/bytes` (`Bytes.Encode.float32`) or a pure-Elm implementation.
 Things to keep in mind:
 
-  * The clone updates the direction _before_ moving, the original _after_; the rounding must happen on the stored values.
+  * The rounding must happen on the stored values: the position after moving, and the direction after turning.
   * The original rounds once from extended precision; `fround(x + sin(dir))` in JavaScript rounds twice (to double, then to float). That only matters if the double result lies exactly halfway between two floats, which should be extraordinarily rare.
   * The original's `sin`/`cos` (Borland's RTL on the x87) and JavaScript's may differ in the last bit. The DOSBox validation found no difference between the harness (glibc's `sinl`) and the real game in ~16,000 states, but JavaScript's `Math.sin` is double precision only.
 
