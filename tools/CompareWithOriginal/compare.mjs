@@ -237,6 +237,7 @@ function compareRound(round, clone, scenario) {
                     id,
                     player: PLAYER_NAMES[id],
                     kind,
+                    // The dir has already been updated for the next tick at this point.
                     original: { x: o.x, y: o.y, dir: oBefore.dir, pixel: [oPx, oPy], dead: o.dead },
                     clone: { x: c.x, y: c.y, dir: cBefore.dir, pixel: [cPx, cPy], dead: c.dead },
                     driftSoFar: maxDrift[id],
