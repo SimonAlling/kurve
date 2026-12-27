@@ -18,7 +18,7 @@ import Types.Player exposing (Player)
 import Types.PlayerId exposing (PlayerId)
 import Types.Radius as Radius
 import Util exposing (isEven)
-import World exposing (Position, distanceBetween)
+import World exposing (Pixel, Position, distanceBetween)
 
 
 type alias SpawnState =
@@ -121,7 +121,7 @@ isTooCloseFor numberOfPlayers config point1 point2 =
         ( ( left, top ), ( right, bottom ) ) =
             spawnArea config.spawn config.world
 
-        availableArea : Float
+        availableArea : Int
         availableArea =
             (right - left) * (bottom - top)
 
@@ -129,7 +129,7 @@ isTooCloseFor numberOfPlayers config point1 point2 =
         -- audacity × total available area > number of players × ( max allowed minimum distance / 2 )² × pi
         maxAllowedMinimumDistance : Float
         maxAllowedMinimumDistance =
-            2 * sqrt (config.spawn.protectionAudacity * availableArea / (toFloat numberOfPlayers * pi))
+            2 * sqrt (config.spawn.protectionAudacity * toFloat availableArea / (toFloat numberOfPlayers * pi))
     in
     Distance.toFloat (distanceBetween point1 point2) < min desiredMinimumDistance maxAllowedMinimumDistance
 
@@ -187,19 +187,19 @@ generateKurveState config numberOfPlayers existingPositions holeStatusFromPrevio
         Random.independentSeed
 
 
-spawnArea : SpawnConfig -> WorldConfig -> ( Position, Position )
+spawnArea : SpawnConfig -> WorldConfig -> ( Pixel, Pixel )
 spawnArea { margin } { width, height } =
     let
-        topLeft : ( Float, Float )
+        topLeft : ( Int, Int )
         topLeft =
             ( margin
             , margin
             )
 
-        bottomRight : ( Float, Float )
+        bottomRight : ( Int, Int )
         bottomRight =
-            ( toFloat width - margin
-            , toFloat height - margin
+            ( width - margin
+            , height - margin
             )
     in
     ( topLeft, bottomRight )
@@ -211,7 +211,9 @@ generateSpawnPosition spawnConfig worldConfig =
         ( ( left, top ), ( right, bottom ) ) =
             spawnArea spawnConfig worldConfig
     in
-    Random.pair (Random.float left right) (Random.float top bottom)
+    Random.pair
+        (Random.int left right |> Random.map toFloat)
+        (Random.int top bottom |> Random.map toFloat)
 
 
 generateSpawnAngle : ( Float, Float ) -> Random.Generator Angle

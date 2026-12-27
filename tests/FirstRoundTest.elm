@@ -64,7 +64,7 @@ expectedEffects =
     -- Spawning:
     , DrawSomething
         { bodyDrawing = []
-        , headDrawing = [ ( Colors.green, { x = 211, y = 192 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 328, y = 296 } ) ]
         }
     , DrawSomething
         { bodyDrawing = []
@@ -72,7 +72,7 @@ expectedEffects =
         }
     , DrawSomething
         { bodyDrawing = []
-        , headDrawing = [ ( Colors.green, { x = 211, y = 192 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 328, y = 296 } ) ]
         }
     , DrawSomething
         { bodyDrawing = []
@@ -80,7 +80,7 @@ expectedEffects =
         }
     , DrawSomething
         { bodyDrawing = []
-        , headDrawing = [ ( Colors.green, { x = 211, y = 192 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 328, y = 296 } ) ]
         }
     , DrawSomething
         { bodyDrawing = []
@@ -88,7 +88,7 @@ expectedEffects =
         }
     , DrawSomething
         { bodyDrawing = []
-        , headDrawing = [ ( Colors.green, { x = 211, y = 192 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 328, y = 296 } ) ]
         }
     , DrawSomething
         { bodyDrawing = []
@@ -96,7 +96,7 @@ expectedEffects =
         }
     , DrawSomething
         { bodyDrawing = []
-        , headDrawing = [ ( Colors.green, { x = 211, y = 192 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 328, y = 296 } ) ]
         }
     , DrawSomething
         { bodyDrawing = []
@@ -104,7 +104,7 @@ expectedEffects =
         }
     , DrawSomething
         { bodyDrawing = []
-        , headDrawing = [ ( Colors.green, { x = 211, y = 192 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 328, y = 296 } ) ]
         }
     , DrawSomething
         { bodyDrawing = []
@@ -112,7 +112,7 @@ expectedEffects =
         }
     , DrawSomething
         { bodyDrawing = []
-        , headDrawing = [ ( Colors.green, { x = 211, y = 192 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 328, y = 296 } ) ]
         }
     , DrawSomething
         { bodyDrawing = []
@@ -120,7 +120,7 @@ expectedEffects =
         }
     , DrawSomething
         { bodyDrawing = []
-        , headDrawing = [ ( Colors.green, { x = 211, y = 192 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 328, y = 296 } ) ]
         }
     , DrawSomething
         { bodyDrawing = []
@@ -129,970 +129,970 @@ expectedEffects =
 
     -- Draw spawn position permanently:
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 211, y = 192 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 328, y = 296 } ) ]
         , headDrawing = []
         }
 
     -- Start moving:
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 212, y = 192 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 212, y = 192 } ) ]
+        { bodyDrawing = []
+        , headDrawing = [ ( Colors.green, { x = 328, y = 296 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 213, y = 191 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 213, y = 191 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 329, y = 297 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 329, y = 297 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 214, y = 191 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 214, y = 191 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 330, y = 297 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 330, y = 297 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 215, y = 191 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 215, y = 191 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 331, y = 298 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 331, y = 298 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 216, y = 191 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 216, y = 191 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 332, y = 298 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 332, y = 298 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 217, y = 190 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 217, y = 190 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 333, y = 299 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 333, y = 299 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 218, y = 190 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 218, y = 190 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 334, y = 299 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 334, y = 299 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 219, y = 190 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 219, y = 190 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 334, y = 300 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 334, y = 300 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 220, y = 190 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 220, y = 190 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 335, y = 300 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 335, y = 300 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 221, y = 190 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 221, y = 190 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 336, y = 301 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 336, y = 301 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 222, y = 189 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 222, y = 189 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 337, y = 301 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 337, y = 301 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 223, y = 189 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 223, y = 189 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 338, y = 302 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 338, y = 302 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 224, y = 189 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 224, y = 189 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 339, y = 302 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 339, y = 302 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 225, y = 189 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 225, y = 189 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 226, y = 188 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 226, y = 188 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 227, y = 188 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 227, y = 188 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 228, y = 188 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 228, y = 188 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 229, y = 188 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 229, y = 188 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 230, y = 188 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 230, y = 188 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 230, y = 187 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 230, y = 187 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 231, y = 187 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 231, y = 187 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 232, y = 187 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 232, y = 187 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 233, y = 187 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 233, y = 187 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 234, y = 186 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 234, y = 186 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 235, y = 186 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 235, y = 186 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 236, y = 186 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 236, y = 186 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 237, y = 186 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 237, y = 186 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 238, y = 185 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 238, y = 185 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 239, y = 185 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 239, y = 185 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 240, y = 185 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 240, y = 185 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 241, y = 185 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 241, y = 185 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 242, y = 185 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 242, y = 185 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 243, y = 184 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 243, y = 184 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 244, y = 184 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 244, y = 184 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 245, y = 184 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 245, y = 184 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 246, y = 184 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 246, y = 184 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 247, y = 183 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 247, y = 183 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 248, y = 183 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 248, y = 183 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 249, y = 183 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 249, y = 183 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 250, y = 183 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 250, y = 183 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 251, y = 182 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 251, y = 182 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 252, y = 182 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 252, y = 182 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 253, y = 182 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 253, y = 182 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 254, y = 182 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 254, y = 182 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 255, y = 182 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 255, y = 182 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 256, y = 181 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 256, y = 181 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 257, y = 181 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 257, y = 181 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 258, y = 181 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 258, y = 181 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 259, y = 181 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 259, y = 181 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 260, y = 180 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 260, y = 180 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 261, y = 180 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 261, y = 180 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 262, y = 180 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 262, y = 180 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 263, y = 180 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 263, y = 180 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 264, y = 180 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 264, y = 180 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 265, y = 179 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 265, y = 179 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 266, y = 179 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 266, y = 179 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 267, y = 179 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 267, y = 179 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 340, y = 303 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 340, y = 303 } ) ]
         }
     , DrawSomething
         { bodyDrawing = []
-        , headDrawing = [ ( Colors.green, { x = 267, y = 179 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 340, y = 303 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 268, y = 178 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 268, y = 178 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 341, y = 304 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 341, y = 304 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 269, y = 178 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 269, y = 178 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 342, y = 304 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 342, y = 304 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 270, y = 178 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 270, y = 178 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 343, y = 305 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 343, y = 305 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 271, y = 178 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 271, y = 178 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 344, y = 305 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 344, y = 305 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 272, y = 177 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 272, y = 177 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 345, y = 306 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 345, y = 306 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 273, y = 177 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 273, y = 177 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 346, y = 306 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 346, y = 306 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 274, y = 177 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 274, y = 177 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 346, y = 307 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 346, y = 307 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 275, y = 177 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 275, y = 177 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 347, y = 307 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 347, y = 307 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 276, y = 177 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 276, y = 177 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 348, y = 308 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 348, y = 308 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 277, y = 176 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 277, y = 176 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 349, y = 308 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 349, y = 308 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 278, y = 176 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 278, y = 176 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 350, y = 309 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 350, y = 309 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 279, y = 176 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 279, y = 176 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 351, y = 309 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 351, y = 309 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 280, y = 176 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 280, y = 176 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 281, y = 175 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 281, y = 175 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 282, y = 175 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 282, y = 175 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 283, y = 175 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 283, y = 175 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 284, y = 175 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 284, y = 175 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 285, y = 175 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 285, y = 175 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 286, y = 174 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 286, y = 174 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 287, y = 174 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 287, y = 174 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 288, y = 174 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 288, y = 174 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 289, y = 174 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 289, y = 174 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 290, y = 173 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 290, y = 173 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 291, y = 173 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 291, y = 173 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 292, y = 173 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 292, y = 173 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 293, y = 173 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 293, y = 173 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 294, y = 172 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 294, y = 172 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 295, y = 172 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 295, y = 172 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 296, y = 172 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 296, y = 172 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 297, y = 172 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 297, y = 172 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 298, y = 172 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 298, y = 172 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 299, y = 171 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 299, y = 171 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 300, y = 171 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 300, y = 171 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 301, y = 171 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 301, y = 171 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 302, y = 171 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 302, y = 171 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 303, y = 170 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 303, y = 170 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 304, y = 170 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 304, y = 170 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 352, y = 310 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 352, y = 310 } ) ]
         }
     , DrawSomething
         { bodyDrawing = []
-        , headDrawing = [ ( Colors.green, { x = 304, y = 170 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 352, y = 310 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 305, y = 170 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 305, y = 170 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 353, y = 311 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 353, y = 311 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 306, y = 169 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 306, y = 169 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 354, y = 311 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 354, y = 311 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 355, y = 312 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 355, y = 312 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 356, y = 312 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 356, y = 312 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 357, y = 313 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 357, y = 313 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 358, y = 313 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 358, y = 313 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 358, y = 314 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 358, y = 314 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 359, y = 314 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 359, y = 314 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 360, y = 315 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 360, y = 315 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 361, y = 315 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 361, y = 315 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 362, y = 316 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 362, y = 316 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 363, y = 316 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 363, y = 316 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 364, y = 317 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 364, y = 317 } ) ]
         }
     , DrawSomething
         { bodyDrawing = []
-        , headDrawing = [ ( Colors.green, { x = 307, y = 169 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 364, y = 317 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 365, y = 318 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 365, y = 318 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 366, y = 318 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 366, y = 318 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 367, y = 319 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 367, y = 319 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 368, y = 319 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 368, y = 319 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 369, y = 320 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 369, y = 320 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 370, y = 320 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 370, y = 320 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 371, y = 321 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 371, y = 321 } ) ]
         }
     , DrawSomething
         { bodyDrawing = []
-        , headDrawing = [ ( Colors.green, { x = 308, y = 169 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 371, y = 321 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 372, y = 322 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 372, y = 322 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 373, y = 323 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 373, y = 323 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 374, y = 323 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 374, y = 323 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 375, y = 324 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 375, y = 324 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 376, y = 324 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 376, y = 324 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 377, y = 325 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 377, y = 325 } ) ]
         }
     , DrawSomething
         { bodyDrawing = []
-        , headDrawing = [ ( Colors.green, { x = 309, y = 169 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 377, y = 325 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 378, y = 326 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 378, y = 326 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 379, y = 326 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 379, y = 326 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 380, y = 327 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 380, y = 327 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 381, y = 327 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 381, y = 327 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 382, y = 328 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 382, y = 328 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 383, y = 328 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 383, y = 328 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 383, y = 329 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 383, y = 329 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 384, y = 329 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 384, y = 329 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 385, y = 330 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 385, y = 330 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 386, y = 330 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 386, y = 330 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 387, y = 331 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 387, y = 331 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 388, y = 331 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 388, y = 331 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 389, y = 332 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 389, y = 332 } ) ]
         }
     , DrawSomething
         { bodyDrawing = []
-        , headDrawing = [ ( Colors.green, { x = 310, y = 169 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 389, y = 332 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 390, y = 333 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 390, y = 333 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 391, y = 333 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 391, y = 333 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 392, y = 334 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 392, y = 334 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 393, y = 334 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 393, y = 334 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 394, y = 335 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 394, y = 335 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 395, y = 335 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 395, y = 335 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 395, y = 336 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 395, y = 336 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 396, y = 336 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 396, y = 336 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 397, y = 337 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 397, y = 337 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 398, y = 337 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 398, y = 337 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 399, y = 338 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 399, y = 338 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 400, y = 338 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 400, y = 338 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 401, y = 339 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 401, y = 339 } ) ]
         }
     , DrawSomething
         { bodyDrawing = []
-        , headDrawing = [ ( Colors.green, { x = 311, y = 168 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 401, y = 339 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 402, y = 340 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 402, y = 340 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 403, y = 340 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 403, y = 340 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 404, y = 341 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 404, y = 341 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 405, y = 341 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 405, y = 341 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 406, y = 342 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 406, y = 342 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 407, y = 342 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 407, y = 342 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 408, y = 343 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 408, y = 343 } ) ]
         }
     , DrawSomething
         { bodyDrawing = []
-        , headDrawing = [ ( Colors.green, { x = 312, y = 168 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 408, y = 343 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 409, y = 344 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 409, y = 344 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 410, y = 344 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 410, y = 344 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 411, y = 345 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 411, y = 345 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 412, y = 345 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 412, y = 345 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 413, y = 346 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 413, y = 346 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 414, y = 346 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 414, y = 346 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 414, y = 347 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 414, y = 347 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 415, y = 347 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 415, y = 347 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 416, y = 348 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 416, y = 348 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 417, y = 349 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 417, y = 349 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 418, y = 349 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 418, y = 349 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 419, y = 350 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 419, y = 350 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 420, y = 350 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 420, y = 350 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 420, y = 351 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 420, y = 351 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 421, y = 351 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 421, y = 351 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 422, y = 352 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 422, y = 352 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 423, y = 352 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 423, y = 352 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 424, y = 353 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 424, y = 353 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 425, y = 353 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 425, y = 353 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 426, y = 354 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 426, y = 354 } ) ]
         }
     , DrawSomething
         { bodyDrawing = []
-        , headDrawing = [ ( Colors.green, { x = 313, y = 168 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 426, y = 354 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 427, y = 355 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 427, y = 355 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 428, y = 355 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 428, y = 355 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 429, y = 356 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 429, y = 356 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 430, y = 356 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 430, y = 356 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 431, y = 357 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 431, y = 357 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 432, y = 357 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 432, y = 357 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 432, y = 358 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 432, y = 358 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 433, y = 358 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 433, y = 358 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 434, y = 359 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 434, y = 359 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 435, y = 359 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 435, y = 359 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 436, y = 360 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 436, y = 360 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 437, y = 360 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 437, y = 360 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 438, y = 361 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 438, y = 361 } ) ]
         }
     , DrawSomething
         { bodyDrawing = []
-        , headDrawing = [ ( Colors.green, { x = 314, y = 168 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 438, y = 361 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 315, y = 167 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 315, y = 167 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 439, y = 362 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 439, y = 362 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 316, y = 167 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 316, y = 167 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 440, y = 362 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 440, y = 362 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 317, y = 167 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 317, y = 167 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 441, y = 363 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 441, y = 363 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 318, y = 167 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 318, y = 167 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 442, y = 363 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 442, y = 363 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 319, y = 167 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 319, y = 167 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 443, y = 364 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 443, y = 364 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 320, y = 166 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 320, y = 166 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 444, y = 364 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 444, y = 364 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 321, y = 166 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 321, y = 166 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 322, y = 166 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 322, y = 166 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 323, y = 166 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 323, y = 166 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 324, y = 165 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 324, y = 165 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 325, y = 165 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 325, y = 165 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 326, y = 165 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 326, y = 165 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 327, y = 165 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 327, y = 165 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 328, y = 164 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 328, y = 164 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 329, y = 164 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 329, y = 164 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 330, y = 164 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 330, y = 164 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 331, y = 164 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 331, y = 164 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 332, y = 164 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 332, y = 164 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 333, y = 163 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 333, y = 163 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 334, y = 163 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 334, y = 163 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 335, y = 163 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 335, y = 163 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 336, y = 163 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 336, y = 163 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 337, y = 162 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 337, y = 162 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 338, y = 162 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 338, y = 162 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 339, y = 162 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 339, y = 162 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 340, y = 162 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 340, y = 162 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 341, y = 162 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 341, y = 162 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 341, y = 161 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 341, y = 161 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 342, y = 161 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 342, y = 161 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 343, y = 161 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 343, y = 161 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 344, y = 161 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 344, y = 161 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 345, y = 160 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 345, y = 160 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 346, y = 160 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 346, y = 160 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 347, y = 160 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 347, y = 160 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 348, y = 160 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 348, y = 160 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 349, y = 159 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 349, y = 159 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 350, y = 159 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 350, y = 159 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 351, y = 159 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 351, y = 159 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 352, y = 159 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 352, y = 159 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 353, y = 159 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 353, y = 159 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 354, y = 158 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 354, y = 158 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 355, y = 158 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 355, y = 158 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 356, y = 158 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 356, y = 158 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 357, y = 158 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 357, y = 158 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 358, y = 157 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 358, y = 157 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 359, y = 157 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 359, y = 157 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 360, y = 157 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 360, y = 157 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 361, y = 157 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 361, y = 157 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 362, y = 156 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 362, y = 156 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 363, y = 156 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 363, y = 156 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 364, y = 156 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 364, y = 156 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 365, y = 156 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 365, y = 156 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 366, y = 156 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 366, y = 156 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 367, y = 155 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 367, y = 155 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 368, y = 155 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 368, y = 155 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 369, y = 155 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 369, y = 155 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 370, y = 155 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 370, y = 155 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 371, y = 154 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 371, y = 154 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 372, y = 154 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 372, y = 154 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 373, y = 154 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 373, y = 154 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 374, y = 154 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 374, y = 154 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 375, y = 154 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 375, y = 154 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 376, y = 153 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 376, y = 153 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 377, y = 153 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 377, y = 153 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 378, y = 153 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 378, y = 153 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 445, y = 365 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 445, y = 365 } ) ]
         }
     , DrawSomething
         { bodyDrawing = []
-        , headDrawing = [ ( Colors.green, { x = 378, y = 153 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 445, y = 365 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 379, y = 152 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 379, y = 152 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 446, y = 366 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 446, y = 366 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 380, y = 152 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 380, y = 152 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 447, y = 366 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 447, y = 366 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 381, y = 152 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 381, y = 152 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 448, y = 367 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 448, y = 367 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 382, y = 152 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 382, y = 152 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 449, y = 367 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 449, y = 367 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 383, y = 151 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 383, y = 151 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 450, y = 368 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 450, y = 368 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 384, y = 151 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 384, y = 151 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 451, y = 368 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 451, y = 368 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 385, y = 151 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 385, y = 151 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 451, y = 369 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 451, y = 369 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 386, y = 151 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 386, y = 151 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 452, y = 369 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 452, y = 369 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 387, y = 151 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 387, y = 151 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 453, y = 370 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 453, y = 370 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 388, y = 150 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 388, y = 150 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 454, y = 370 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 454, y = 370 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 389, y = 150 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 389, y = 150 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 455, y = 371 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 455, y = 371 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 390, y = 150 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 390, y = 150 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 456, y = 371 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 456, y = 371 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 391, y = 150 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 391, y = 150 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 392, y = 149 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 392, y = 149 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 393, y = 149 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 393, y = 149 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 394, y = 149 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 394, y = 149 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 395, y = 149 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 395, y = 149 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 396, y = 149 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 396, y = 149 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 397, y = 148 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 397, y = 148 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 398, y = 148 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 398, y = 148 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 399, y = 148 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 399, y = 148 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 400, y = 148 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 400, y = 148 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 401, y = 147 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 401, y = 147 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 402, y = 147 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 402, y = 147 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 403, y = 147 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 403, y = 147 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 404, y = 147 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 404, y = 147 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 405, y = 146 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 405, y = 146 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 406, y = 146 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 406, y = 146 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 407, y = 146 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 407, y = 146 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 408, y = 146 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 408, y = 146 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 409, y = 146 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 409, y = 146 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 410, y = 145 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 410, y = 145 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 411, y = 145 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 411, y = 145 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 412, y = 145 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 412, y = 145 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 413, y = 145 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 413, y = 145 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 414, y = 144 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 414, y = 144 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 415, y = 144 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 415, y = 144 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 457, y = 372 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 457, y = 372 } ) ]
         }
     , DrawSomething
         { bodyDrawing = []
-        , headDrawing = [ ( Colors.green, { x = 415, y = 144 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 457, y = 372 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 416, y = 144 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 416, y = 144 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 458, y = 373 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 458, y = 373 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 417, y = 143 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 417, y = 143 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 459, y = 373 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 459, y = 373 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 418, y = 143 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 418, y = 143 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 460, y = 374 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 460, y = 374 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 419, y = 143 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 419, y = 143 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 461, y = 374 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 461, y = 374 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 420, y = 143 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 420, y = 143 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 462, y = 375 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 462, y = 375 } ) ]
         }
     , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 421, y = 143 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 421, y = 143 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 422, y = 142 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 422, y = 142 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 423, y = 142 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 423, y = 142 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 424, y = 142 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 424, y = 142 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 425, y = 142 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 425, y = 142 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 426, y = 141 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 426, y = 141 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 427, y = 141 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 427, y = 141 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 428, y = 141 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 428, y = 141 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 429, y = 141 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 429, y = 141 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 430, y = 141 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 430, y = 141 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 431, y = 140 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 431, y = 140 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 432, y = 140 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 432, y = 140 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 433, y = 140 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 433, y = 140 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 434, y = 140 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 434, y = 140 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 435, y = 139 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 435, y = 139 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 436, y = 139 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 436, y = 139 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 437, y = 139 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 437, y = 139 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 438, y = 139 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 438, y = 139 } ) ]
-        }
-    , DrawSomething
-        { bodyDrawing = [ ( Colors.green, { x = 439, y = 138 } ) ]
-        , headDrawing = [ ( Colors.green, { x = 439, y = 138 } ) ]
+        { bodyDrawing = [ ( Colors.green, { x = 463, y = 376 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 463, y = 376 } ) ]
         }
     , DrawSomething
         { bodyDrawing = []
-        , headDrawing = [ ( Colors.green, { x = 440, y = 138 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 463, y = 376 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 464, y = 377 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 464, y = 377 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 465, y = 377 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 465, y = 377 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 466, y = 378 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 466, y = 378 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 467, y = 378 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 467, y = 378 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 468, y = 379 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 468, y = 379 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 469, y = 379 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 469, y = 379 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 469, y = 380 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 469, y = 380 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 470, y = 380 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 470, y = 380 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 471, y = 381 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 471, y = 381 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 472, y = 381 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 472, y = 381 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 473, y = 382 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 473, y = 382 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 474, y = 382 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 474, y = 382 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 475, y = 383 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 475, y = 383 } ) ]
         }
     , DrawSomething
         { bodyDrawing = []
-        , headDrawing = [ ( Colors.green, { x = 441, y = 138 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 475, y = 383 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 476, y = 384 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 476, y = 384 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 477, y = 384 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 477, y = 384 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 478, y = 385 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 478, y = 385 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 479, y = 385 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 479, y = 385 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 480, y = 386 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 480, y = 386 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 481, y = 386 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 481, y = 386 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 482, y = 387 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 482, y = 387 } ) ]
         }
     , DrawSomething
         { bodyDrawing = []
-        , headDrawing = [ ( Colors.green, { x = 442, y = 138 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 482, y = 387 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 483, y = 388 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 483, y = 388 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 484, y = 388 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 484, y = 388 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 485, y = 389 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 485, y = 389 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 486, y = 389 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 486, y = 389 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 487, y = 390 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 487, y = 390 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 488, y = 390 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 488, y = 390 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 488, y = 391 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 488, y = 391 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 489, y = 391 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 489, y = 391 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 490, y = 392 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 490, y = 392 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 491, y = 392 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 491, y = 392 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 492, y = 393 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 492, y = 393 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 493, y = 393 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 493, y = 393 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 494, y = 394 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 494, y = 394 } ) ]
         }
     , DrawSomething
         { bodyDrawing = []
-        , headDrawing = [ ( Colors.green, { x = 443, y = 138 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 494, y = 394 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 495, y = 395 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 495, y = 395 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 496, y = 395 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 496, y = 395 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 497, y = 396 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 497, y = 396 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 498, y = 396 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 498, y = 396 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 499, y = 397 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 499, y = 397 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 500, y = 397 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 500, y = 397 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 500, y = 398 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 500, y = 398 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 501, y = 398 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 501, y = 398 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 502, y = 399 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 502, y = 399 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 503, y = 399 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 503, y = 399 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 504, y = 400 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 504, y = 400 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 505, y = 400 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 505, y = 400 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 506, y = 401 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 506, y = 401 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 506, y = 402 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 506, y = 402 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 507, y = 402 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 507, y = 402 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 508, y = 403 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 508, y = 403 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 509, y = 403 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 509, y = 403 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 510, y = 404 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 510, y = 404 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 511, y = 404 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 511, y = 404 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 512, y = 405 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 512, y = 405 } ) ]
         }
     , DrawSomething
         { bodyDrawing = []
-        , headDrawing = [ ( Colors.green, { x = 444, y = 137 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 512, y = 405 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 513, y = 406 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 513, y = 406 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 514, y = 406 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 514, y = 406 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 515, y = 407 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 515, y = 407 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 516, y = 407 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 516, y = 407 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 517, y = 408 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 517, y = 408 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 518, y = 408 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 518, y = 408 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 519, y = 409 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 519, y = 409 } ) ]
         }
     , DrawSomething
         { bodyDrawing = []
-        , headDrawing = [ ( Colors.green, { x = 445, y = 137 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 519, y = 409 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 520, y = 410 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 520, y = 410 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 521, y = 410 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 521, y = 410 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 522, y = 411 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 522, y = 411 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 523, y = 411 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 523, y = 411 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 524, y = 412 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 524, y = 412 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 525, y = 412 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 525, y = 412 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 525, y = 413 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 525, y = 413 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 526, y = 413 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 526, y = 413 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 527, y = 414 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 527, y = 414 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 528, y = 414 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 528, y = 414 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 529, y = 415 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 529, y = 415 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = [ ( Colors.green, { x = 530, y = 415 } ) ]
+        , headDrawing = [ ( Colors.green, { x = 530, y = 415 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = []
+        , headDrawing = [ ( Colors.green, { x = 531, y = 416 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = []
+        , headDrawing = [ ( Colors.green, { x = 531, y = 416 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = []
+        , headDrawing = [ ( Colors.green, { x = 532, y = 417 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = []
+        , headDrawing = [ ( Colors.green, { x = 533, y = 417 } ) ]
+        }
+    , DrawSomething
+        { bodyDrawing = []
+        , headDrawing = [ ( Colors.green, { x = 534, y = 418 } ) ]
         }
     ]
 
