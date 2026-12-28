@@ -6,8 +6,8 @@ This directory contains tooling for **automated, tick-by-tick comparison of how 
 # 100 seeds × 2 rounds with all six players, steered by bots:
 npm run compare-with-original -- --seeds 1-100 --rounds 2
 
-# Same, but with the float32 issue (see below) taken out of the equation, and details about every difference:
-npm run compare-with-original -- --seeds 1-100 --rounds 2 --float-model double --verbose
+# Same, but with details about every difference:
+npm run compare-with-original -- --seeds 1-100 --rounds 2 --verbose
 
 # Check that the native build of the original behaves exactly like the real ZATACKA.EXE in DOSBox:
 node tools/CompareWithOriginal/validate-against-dosbox.mjs
@@ -38,7 +38,7 @@ The DOSBox validation additionally requires DOSBox 0.74 (no window or `sudo` nee
 `harness.cpp` `#include`s the reconstructed source code of the original game and runs its `main()` **as is**.
 The only changes to the game's code are mechanical:
 
-  * `original.mjs` removes inline `asm` lines and renames `main`. With `--float-model double`, it also turns `x`, `y` and `dir` into `double`.
+  * `original.mjs` removes inline `asm` lines and renames `main`.
   * `harness.cpp` redefines a few names with macros before `#include`-ing the source code: `random` (Borland's, see below), `sin` and `cos` (extended precision, and `sin` detects the start of a round), and `malloc` as `calloc` (the game assumes that fresh heap memory is zeroed).
 
 The game thinks it's talking to BGI and DOS, but it's talking to the stand-ins in `shim/` and `harness.cpp`:
@@ -77,7 +77,6 @@ With `--verbose`, the surroundings of the first difference are printed for both 
 
 Options for isolating differences:
 
-  * `--float-model double`: makes the original use double precision (like the clone) for positions and directions.
   * `--holes off`: no holes in either game.
 
 ## Validation against DOSBox
@@ -92,29 +91,23 @@ Result: with 5 players, 19 rounds and ~5000 ticks with buttons held, all **16,07
 
 Each section has an explicit anchor that doesn't depend on its heading. Code that handles a finding refers to it as `README.md#<anchor>`, so `git grep <anchor>` finds both the explanation and the code.
 
-Rounds diverge mostly because of **float32 vs double**.
+Kurves move exactly like in the original. The differences that remain are described below.
 
 | Configuration                                       | Rounds | Identical | Equivalent | Diverged / different                                                                                                              |
 |-----------------------------------------------------|-------:|----------:|-----------:|-----------------------------------------------------------------------------------------------------------------------------------|
-| 6 players (`--seeds 1-100 --rounds 2`)              |    200 |         1 |          0 | 199: 196 `differentPosition`, 1 `diesOnlyInClone`, 2 `diesOnlyInOriginal`                                                         |
-| 2 players (`--players red,yellow`, same seeds)      |    200 |        20 |         33 | 147: 147 `differentPosition`                                                                                                      |
-| 6 players, `--float-model double` (seeds 1–150)     |    300 |       136 |        160 | 4: 2 `diesOnlyInOriginal`, 1 `differentSurvivors`, 1 `differentCanvas`                                                            |
+| 6 players (`--seeds 1-100 --rounds 2`)              |    200 |       103 |         94 | 3: 1 `diesOnlyInOriginal`, 2 `differentCanvas`                                                                                    |
+| 2 players (`--players red,yellow`, same seeds)      |    200 |        90 |        110 | 0                                                                                                                                 |
 
 <a id="float32-precision"></a>
 ### Positions and directions are float32 in the original
 
-The original stores `x`, `y` and `dir` as `float` (computing in x87 extended precision, then rounding on every store), while the clone uses `Float` (double).
-The difference accumulates until a Kurve ends up in a different pixel than in the original.
-With 6 players, the first divergence happens at tick 283 in the median case (10th percentile: 75, 90th: 585), whereas rounds last ~1300 ticks.
+The original stores `x`, `y` and `dir` as `float` (computing in x87 extended precision, then rounding on every store), while Elm's `Float` is a double.
+The clone therefore rounds to float32 after every update of position and direction (see [Fixing float32 in the clone](#fixing-float32)).
+Without that, the difference accumulated until a Kurve ended up in a different pixel than in the original.
+With 6 players, the first divergence happened at tick 283 in the median case (10th percentile: 75, 90th: 585), whereas rounds last ~1300 ticks.
 (The tool prints the median and percentiles in its summary.)
 
-It's usually a 1-pixel difference that only rarely changes the outcome of the round; but when it does, it's essentially random.
-
-```bash
-npm run compare-with-original -- --players red,yellow --seeds 2 --rounds 2 --verbose
-```
-
-Making the clone round to float32 after every update of position and direction would fix this (see [Fixing float32 in the clone](#fixing-float32)).
+It was usually a 1-pixel difference that only rarely changed the outcome of the round; but when it did, it was essentially random.
 
 <a id="holy-heads"></a>
 ### Holy heads are obstacles in the original
@@ -124,7 +117,7 @@ Since collision detection is `getpixel`, **you can crash into the head of a holy
 In the clone, a holy Kurve occupies nothing.
 
 ```bash
-npm run compare-with-original -- --seeds 10 --rounds 2 --float-model double --verbose  # Blue crashes into holy Orange
+npm run compare-with-original -- --seeds 75 --rounds 2 --verbose  # Pink crashes into holy Orange
 ```
 
 (At the end of a round, a holy head is also left on screen in the original. That's counted as `equivalent`.)
@@ -140,7 +133,7 @@ Consequences:
   * The clone can end a round with **nobody alive** if the last two die in the same tick. That can't happen in the original: the survivor is decided by processing order.
 
 ```bash
-npm run compare-with-original -- --seeds 22 --rounds 2 --float-model double --verbose  # Green survives only in the original
+npm run compare-with-original -- --seeds 233 --rounds 2 --verbose  # Yellow survives only in the original
 ```
 
 <a id="holy-kurve-erases-pixels"></a>
@@ -150,7 +143,7 @@ In a hole, the original saves the 3×3 background before drawing the head, and p
 If another Kurve paints there in between, that paint is erased when the background is restored.
 
 ```bash
-npm run compare-with-original -- --seeds 123 --rounds 2 --float-model double --verbose  # Orange erases a Pink pixel
+npm run compare-with-original -- --seeds 123 --rounds 2 --verbose  # Orange erases a Pink pixel
 ```
 
 <a id="stale-spawn-background"></a>
@@ -160,7 +153,7 @@ A Kurve that starts a round in a hole (hole status persists between rounds in th
 That can resurrect bits of old trails:
 
 ```bash
-npm run compare-with-original -- --players red,yellow --seeds 9 --rounds 3 --float-model double  # round 3: 2 Yellow pixels from round 2
+npm run compare-with-original -- --players red,yellow --seeds 9 --rounds 3  # round 3: 2 Yellow pixels from round 2
 ```
 
 This is counted as `equivalent` (it's a cosmetic difference, practically speaking), so `--verbose` doesn't show it; use `--dump 3:0` with the harness to see it.
@@ -193,7 +186,7 @@ The spawn square counts as solid unless the first tick restores a full 3×3 back
 <a id="fixing-float32"></a>
 ### Fixing float32 in the clone
 
-Elm has no `Math.fround`. Options include a round trip through `elm/bytes` (`Bytes.Encode.float32`) or a pure-Elm implementation.
+Elm has no `Math.fround`, so the clone implements its own version of it.
 Things to keep in mind:
 
   * The original rounds once from extended precision; `fround(x + sin(dir))` in JavaScript rounds twice (to double, then to float). That only matters if the double result lies exactly halfway between two floats, which should be extraordinarily rare.

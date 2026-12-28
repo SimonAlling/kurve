@@ -13,6 +13,7 @@ COPY tsconfig.json .
 COPY review review
 COPY tools/ScenarioInOriginalGame tools/ScenarioInOriginalGame
 COPY tools/CompareWithOriginal tools/CompareWithOriginal
+COPY tools/BenchmarkFround tools/BenchmarkFround
 COPY tests tests
 COPY src src
 RUN npm run check-formatting

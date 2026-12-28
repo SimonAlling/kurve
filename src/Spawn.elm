@@ -5,6 +5,7 @@ import Dict
 import Drawing exposing (WhatToDraw, drawSpawnsPermanently, drawSpawnsTemporarily)
 import Holes exposing (HoleStatus(..), Holiness(..), generateSolidTicks)
 import Input exposing (toStringSetControls)
+import Math
 import Players exposing (ParticipatingPlayers)
 import Random
 import Random.Extra as Random
@@ -218,4 +219,4 @@ generateSpawnPosition spawnConfig worldConfig =
 
 generateSpawnAngle : ( Float, Float ) -> Random.Generator Angle
 generateSpawnAngle ( min, max ) =
-    Random.float min max |> Random.map Angle
+    Random.float min max |> Random.map (Math.fround >> Angle)

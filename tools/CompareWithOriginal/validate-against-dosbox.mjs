@@ -69,7 +69,7 @@ async function main() {
     const players = options.players.split(",").map(Number).sort((a, b) => a - b);
     if (players.includes(5)) fail("Blue (mouse) is not supported.");
 
-    if (!options["no-build"]) buildHarness(options.decomp, "float");
+    if (!options["no-build"]) buildHarness(options.decomp);
 
     console.log(`🚀 Running ${path.join(options.game, "ZATACKA.EXE")} in headless DOSBox for ${options.seconds} seconds …`);
     const samples = await recordDosbox(options.game, players, Number(options.seconds) * 1000, options.steering === "on");
@@ -80,7 +80,7 @@ async function main() {
 
     const replayFile = path.join(BUILD_DIR, "dosbox-replay.txt");
     fs.writeFileSync(replayFile, presses.map((p) => `${p.round} ${p.tick} ${p.id} ${p.button}\n`).join(""));
-    const harnessRounds = runOriginal(harnessPath("float"), {
+    const harnessRounds = runOriginal(harnessPath(), {
         players,
         rounds: String(rounds.length),
         seed: "1",
