@@ -2,6 +2,7 @@ module Types.Angle exposing
     ( Angle(..)
     , add
     , cos
+    , map
     , negate
     , sin
     , toFloat
@@ -18,6 +19,11 @@ type Angle
 toFloat : Angle -> Float
 toFloat (Angle a) =
     a
+
+
+map : (Float -> Float) -> Angle -> Angle
+map f (Angle a) =
+    Angle (f a)
 
 
 add : Angle -> Angle -> Angle

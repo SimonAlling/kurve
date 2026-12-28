@@ -13,12 +13,12 @@ export function requireBuilt(file) {
     if (!fs.existsSync(file)) fail(`Can't find ${file}. Run without --no-build to build it.`);
 }
 
-export function harnessPath(floatModel) {
-    return path.join(BUILD_DIR, `harness-${floatModel}`);
+export function harnessPath() {
+    return path.join(BUILD_DIR, "harness");
 }
 
-export function buildHarness(decompDir, floatModel) {
-    const output = harnessPath(floatModel);
+export function buildHarness(decompDir) {
+    const output = harnessPath();
     const source = path.join(decompDir, "zatacka.cpp");
     if (!fs.existsSync(source)) fail(`Can't find ${source}. Run 'git submodule update --init', or use --decomp to specify where zatacka-decomp is.`);
     fs.mkdirSync(BUILD_DIR, { recursive: true });
@@ -28,10 +28,7 @@ export function buildHarness(decompDir, floatModel) {
     let generated = fs.readFileSync(source, "utf-8");
     generated = replaceExactly(generated, /^\s*asm\s.*$/gm, "// (inline asm removed)", 5);
     generated = replaceExactly(generated, /^void main\(void\)$/gm, "void zatacka_main(void)", 1);
-    if (floatModel === "double") { // takes README.md#float32-precision out of the equation
-        generated = replaceExactly(generated, /^float (x|y|dir)\[/gm, "double $1[", 3);
-    }
-    const generatedDir = path.join(BUILD_DIR, `generated-${floatModel}`);
+    const generatedDir = path.join(BUILD_DIR, "generated");
     fs.mkdirSync(generatedDir, { recursive: true });
     fs.writeFileSync(path.join(generatedDir, "zatacka.generated.cpp"), generated);
 
@@ -42,7 +39,8 @@ export function buildHarness(decompDir, floatModel) {
             "-std=gnu++14",
             "-O2",
             // Evaluate float/double arithmetic with x87 extended precision, like the original:
-            ...(floatModel === "float" ? ["-mfpmath=387", "-fexcess-precision=standard"] : []),
+            "-mfpmath=387",
+            "-fexcess-precision=standard",
             "-Wall",
             "-Wno-register",
             "-Wno-format-truncation",

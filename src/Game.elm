@@ -27,6 +27,7 @@ import Drawing exposing (WhatToDraw, getColorAndDrawingPosition)
 import Events exposing (Prevention(..))
 import Holes exposing (HoleStatus, Holiness(..), getHoliness, updateHoleStatus)
 import Input exposing (Button)
+import Math
 import Overlay
 import Players exposing (ParticipatingPlayers)
 import Random
@@ -437,7 +438,7 @@ updateKurve config turningState occupiedPixels kurve =
 
         newDirection : Angle
         newDirection =
-            Angle.add kurve.state.direction <| computeAngleChange config.kurves turningState
+            Angle.map Math.fround <| Angle.add kurve.state.direction <| computeAngleChange config.kurves turningState
 
         ( x, y ) =
             kurve.state.position
@@ -450,8 +451,8 @@ updateKurve config turningState occupiedPixels kurve =
             --   * Directions are zeroed around down, not right as in standard math.
             --   * User input is handled after moving, so the new direction doesn't affect this tick and is therefore NOT used here.
             --
-            ( x + distanceTraveledSinceLastTick * Angle.sin kurve.state.direction
-            , y + distanceTraveledSinceLastTick * Angle.cos kurve.state.direction
+            ( x + distanceTraveledSinceLastTick * Angle.sin kurve.state.direction |> Math.fround
+            , y + distanceTraveledSinceLastTick * Angle.cos kurve.state.direction |> Math.fround
             )
 
         ( confirmedDrawingPositions, fate ) =

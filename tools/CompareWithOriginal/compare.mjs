@@ -23,7 +23,6 @@ Options:
   --rounds N          Rounds per seed (default: 1)
   --bot-seed N        Seed for the bots' RNG (default: same as --seeds)
   --holes on|off      (default: on)
-  --float-model M     "float" (like the original) or "double" (like the clone) for positions and directions in the original (default: float)
   --max-ticks N       After this many ticks, bots stop steering (default: 20000)
   --verbose           Show details about every divergence
   --json FILE         Also write all results as JSON to FILE
@@ -39,7 +38,6 @@ async function main() {
             rounds: { type: "string", default: "1" },
             "bot-seed": { type: "string" },
             holes: { type: "string", default: "on" },
-            "float-model": { type: "string", default: "float" },
             "max-ticks": { type: "string", default: "20000" },
             verbose: { type: "boolean", default: false },
             json: { type: "string" },
@@ -62,13 +60,11 @@ async function main() {
     if (options["bot-seed"] !== undefined) requireInt(options["bot-seed"], "--bot-seed", 0);
     if (!["on", "off"].includes(options.holes)) fail(`--holes must be "on" or "off", not "${options.holes}".`);
     const holes = options.holes === "on";
-    const floatModel = options["float-model"];
-    if (!["float", "double"].includes(floatModel)) fail(`Unknown float model: ${floatModel}`);
 
-    const harness = harnessPath(floatModel);
+    const harness = harnessPath();
     const cloneSimulationJs = path.join(BUILD_DIR, "CloneSimulation.js");
     if (!options["no-build"]) {
-        buildHarness(options.decomp, floatModel);
+        buildHarness(options.decomp);
         buildCloneSimulation();
     }
     requireBuilt(cloneSimulationJs);
